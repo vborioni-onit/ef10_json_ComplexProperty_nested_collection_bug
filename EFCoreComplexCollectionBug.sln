@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11828.311 oobstable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EFCoreComplexCollectionBug", "EFCoreComplexCollectionBug.csproj", "{61FE69B9-456D-B7B2-6A58-0818FB0267D9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{61FE69B9-456D-B7B2-6A58-0818FB0267D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61FE69B9-456D-B7B2-6A58-0818FB0267D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61FE69B9-456D-B7B2-6A58-0818FB0267D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61FE69B9-456D-B7B2-6A58-0818FB0267D9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {90FE7E9E-1F2B-42F8-AA78-D41D3E5CF395}
+	EndGlobalSection
+EndGlobal
